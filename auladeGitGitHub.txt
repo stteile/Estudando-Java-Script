@@ -43,7 +43,9 @@ E para verificar usamos o : git config –global user.name ou user.email
 Para salvar o arquivo criado dentro do nano usamos o comando ( Crtl +O) 
 Para sair doo arquivo e voltar a pagina inicial do terminal bash (Ctrl + X)
 8 – git log -> O comando (git log) ]e utilizado para verificar o historico dos seus commits(saves) tudo o que aconteceu durante os nossos salvamentos.
+
 //BRANCHES
+
 Branches – sao caminhos secundarios utilizados de maneira a testar alguns codigos, e um segundo arquivo carregado das informacoes do primeiro de maneira a ver mais opcoes sem estragar o percurso corrido.
 - Para criar uma branch nova para uma linha secundaria usmos o comando: (git checkout –b + onomedbranch)
 - Para saber em qual branch(caminho) estamos usamos o seguinte comando: (git branch)
@@ -60,14 +62,18 @@ Mas ainda assim a branch secundaria se mantem com os mesmos dados, mas a branch 
 Att: No nosso dia dia trabalhamos nas branchs secundarias so apois colcluir a branch secundaria e ver que deu certo ]e que a gente merge com a branch maiin a nossa branch princpal, e nunca sair sem fazer o commit.
 12 – git branch –m -> ]e o comando que serve para renomear a branch
 13 – touch -> O comando (touch + nomedoarquivo.txt) ou outra extensao serve para criar um novo arquivo sem nenhuma informacao.
+
 //COMANDOS PARA VINCULAR O NOSSO GIT LOCAL COM O GITHUB, PASSOS.
+
 1.	Ter Uma  conta no github configurada,.
 2.	Para vinncular o nosso repositorio local com o do guithub usar o link apartir do (git remote add origin + o link)
 3.	Para enviar todos os nossos dados da nossa branch main usamos o comando (git push origin main) isto enviara o estado atual da nossa branch mais para o github, ]e como se fosse uma sincronizacao. O mesmo fazemos caso queiramos mandar os dados de outra branch. Exe: git push origin secundaria01, isto envia altmaticamente a nossa branch  seccundaria para a nossa origem remota.
 4.	Para vincular as nossas branchs la na nossa origen remota fizemos um PULL REQUEST, mas isto nao nao ]e fazer o merge, ]e apenas uma fazer da aprovacao e a subida da branch secundaria.
 5.	Apois fazer o Pull Request ]e que fizemos o merge, caso a gente concorde com esta branch
 6.	Para atualizar a nossa main local com os dados vindos da main remota, usamos o comando (git pull origin main), este ]e o oposto do (git push origin main).
+
 //FORK
+
 O fork, ]e oclone de um codigo completo, que copiado o link apartir do github do perfil de alguem podemos colar o link em uma nossa pasta local e fizemos a alteracao do que precisamos fazer depois enviar um pullrequest para o  dono de maneira a ver se ele aprova ou nao a nossa alteracao. Nesse caso usamos o comando
 (git clone + o link da fork copiada)
 // GITHUB &VS CODE
@@ -76,7 +82,9 @@ O fork, ]e oclone de um codigo completo, que copiado o link apartir do github do
 3.	Ja dentro da nossa branch secundaria nesse caso a develop. Podemos comecar a trabalhar de maneira que a nossa develop sirva como a main no momento sendo assim. Fizemos o seguinte comando: (git pull origin develop) – usamos este comando para garantir que a nossa branch develop esteja totalmente atualizada. Dai comecamos o trabalho criando novas branchs para a nossa branch develop. Com os comandos git checkout –b +categoriadabrach/nomedabranch. isto tudo apaprtir da develop, so dentro da develop ]e que usamos esta padronizacao.
 Obs: as categorias da branchs tenhem cada uma objecticos diferentes, para isto pesquisar sobre e colocar em pratica. 
 Att: Conforme tem a padronizacao de branchs, tambm tem a padronizacao de commits, Tambm pesquisar e gurdar aqui no nosso pc.
+
 //GITKEEP E GITIGNOR
+
 O Git e uma extensao criada para versionar arquivos de texto, entao quando queremos que ao trabalhar em um projecto e la tenha uma foto ou algo do genero deentro da pasta a trabalhar, para nao dar bug, ou problema criamos um arquivo dentro da nossa pasta(repositorio) com o seguinte nome (.gitignore) e em seguida dentro deste arquivo colocamos o nome do arquivo que queremos que o git ignore. Ex: picsart.jp dentro  do arquivo criado (.gitignore).
 Outra forma ]e fazer a marcacao do o (*) onde colocamos (*.jp) nesse cxaso todos os arquivos que tenham esta extensao serao ignorados pelo git.
 O git nao le arquivos ignorados, portanto ao fazer a sincronizacao com o nosso repositorio remoto a pasta com os arquivos ignorados nao ira aparecer la no nosso repositorio remoto. Para que a pasta com os arquivosignorados apareca teremos de criar um ovo arquivo no nosso repositorio local, como seguinte nome (.gitkeep), mas dentro da pasta que queremos que aparece . dentro da pasta onde estao os arquivos ignorados criamos um novo arquivo chamado (.gitkeep). Serve para mostrar ao nosso repositorio remoto que aquela pasta existe.
