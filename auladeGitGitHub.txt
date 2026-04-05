@@ -1,0 +1,82 @@
+Estudando Git e GitHub
+Comandos essencias usados no git bash, ou de qualquer terminal
+1 - ls . o LS lista o que tem no diretorio 
+2 - cd . o CD muda de diretorio
+Palavras. se misturarmos cd e desktop, o git nos leva ao ambiente de trabalho, pois desktop quer dizer ambiente de trabalho.
+OBS: O cd seleciona a pasta ou local onde estar, como se fosse enter, o ls lista tudo que tem dentro da pasta em que estas e para isto temos que misturar este comando cd, com algum comando da lista.
+Obs: O cd simples ele retorna para a ppagina inicial, tipo onde e o nosso inicio.cdl
+3 - pwd . o PWD mostra pra nos onde estamos localizados, é tipo onde os meus arquivos stteile estão.
+4 -  .. . O ponto ponto .. volta uma pasta abaixo da minha localização e o . ponto ]e a referencia da propria pasta. 
+5 - Ctrl L, o Contrl L limpo todo ambiente de trabalho do nosso git bash
+6 - mkdir . o Makedirection(mkdir) ]e um comando utilizado para criar pastas novas, apois o mkdir criamos a pasta dando nome a ela. 
+Obs: Caso queiramos entrar nela damos o comando ( cd + o nome da pasta + /) nunca esquecer esta barra(cd/)
+Att: O LS -A (ls -a). Ele mostra todos arquivos invisiveis dentro da pasta
+7 -  cat. O CAT (cat) ]e o comando que nos permite abrir um arquivo de maneira a ver o que tem dentro do mesmo arquivo.
+
+//FlUXO DE TRABALHO OU PASSOS A SEGUIR
+1.	Criar o diretorio do projecto
+2.	2. Iniciar p git dentro do diretorio criado(git init .)
+3.	3. Edita ou cria arquivos
+4.	git status
+5.	git add <nomearquivo>
+6.	git commit –m ”mensagem”
+7.	git status
+8.	volta para o passo 3
+
+//COMANDOS GIT
+
+1 - (git init .) . O git init .  ->  ]e um comando que vai permitir colocar a pasta como uma pasta especial, que nos permitira fazer repositorios dentro dela, desde o momento em que mandamos o comando git init . a pasta automaticamente se transforma em uma pasta principal(main).  A pasta se transforma em um repositorio git, onde conseeguimos versionar coisas, arquivos.
+2 - (rm -rf .git/) -> este comando ]e o comando que vai fazer com que esta pasta volte ao seu estado normal, sem nenhuma especialidade, voltando assima se tranformar em uma pasta normal. Obs: este comando tambm  vai apagar todas as subpastas dentro da mesma de forma recursiva.
+Att: rm -rf,  colocados na pasta principal c, destroi todos os arquivos do computador, pois ele estara excluindo tudo dentro daquela pasta.
+3 – git add  -> o (git add) ]e um comando que permite transformar um arquivo normal para arquivo git, que permitira fazer comits dentro dela. Sinaliza o que vai entrar no nosso chekpoint.
+- Para adicionar todos os arquivos dentro da pasta atual usamos: (git add .) o ponto porque ele aponta para a pasta atual.
+- Para adicionar todos os arquivos que comecem com a mesma letra usamos o (git add + primeirapalavraemcomundosarquivos_*)
+- Para adicionar todos os arquivos (git add *) quase a mesma coisa que o (git add .) a diferente [e conceitual. 
+O git add coloca o arquivo pronto a recerber o seu commit(save) ou nome do commit.
+4 – git commit – m -> O commando (git commit –m + “msg”) ]e o commando usado para dar nome ao nosso commit, ou seja para adicionar o nosso arquivo a um commit dando um nome a ele.
+5 – git status -> o (git status) serve para verificar o estado da nossa pasta atual junto com os arquivos dentro dela.
+6 – git config –global -> este comando vai permitir que configuremos o nosso user.email e o nosso user.name, pois para que possamos azer qualquer alteracao no nosso arquivo ]e preciso uma identificacao para se saber quem foi o responsavel pela alteracao visto que um docomento pode ser trabalhado por varias pessoas de uma vez so.
+Para configuar o email: git config –global user.email you@example.com
+Para configurar o user.name: git config –global user.name “your name”
+E para verificar usamos o : git config –global user.name ou user.email
+7 – nano -> O nano ]e um editor de texto dentro do bash para abrir o arquivos usamos o comando: nano + nomearquivo.txt.  
+Para salvar o arquivo criado dentro do nano usamos o comando ( Crtl +O) 
+Para sair doo arquivo e voltar a pagina inicial do terminal bash (Ctrl + X)
+8 – git log -> O comando (git log) ]e utilizado para verificar o historico dos seus commits(saves) tudo o que aconteceu durante os nossos salvamentos.
+//BRANCHES
+Branches – sao caminhos secundarios utilizados de maneira a testar alguns codigos, e um segundo arquivo carregado das informacoes do primeiro de maneira a ver mais opcoes sem estragar o percurso corrido.
+- Para criar uma branch nova para uma linha secundaria usmos o comando: (git checkout –b + onomedbranch)
+- Para saber em qual branch(caminho) estamos usamos o seguinte comando: (git branch)
+-- Para mudar de branch usamos o comando : git checkout + nomedabrach sem o –b
+Obs: O –b s]o usamos para criar uma nova branch.
+9 – git merge -> o comando (git merge + a brech) ele pega as branches e mescla tudo ou seja ele junta todas as branches e as transforma em uma so.  O que significa que se estivermos na brach main e usamos o comando git merge + secundaria isto  vai  trazer as alteracoes da branch secundaria para a minha branch main. 
+Att: Ao fazer o merge de duas branchs diferentes, caso nas branchs se tenha alterado a mesma linha, os arquivos a serem mergidos entram em conflito, para isto devemos escolher a melhor mersao para a mais e commitar a nossa solucao.
+Mas ainda assim a branch secundaria se mantem com os mesmos dados, mas a branch main fica alterada junto com os da secundaria porque fizemos um merge.
+10 – git branch –D -> O comando (git branch –D + nomedabranch) ]e usada para deletar uma branch, mas para isto devemos estar em outra branch que nao seja a branch a ser deletada.
+
+11 – git diff -> o comando git diff +  nomedorquivo) vai nos permitir ver e analizar tudo que foi alterado no arquivo mencionado, e tudo que foi alterado sem ter feito commit nele e fica tudo verde. O diff serve para ver o que tem de diferenca do estado atual do arquivo com o estado anterior, podemos dizer que ]e um comando de verificacao.
+- Para mostrar a alteracao de todos os arquivos usamos ( git diff .) o ponto porque ele aponta para pasta atual.
+11- git reset -> ele pode alterar o estado de um arquivo ja modificado pronto para o commit e voltado ao estado normal. Ele ]e o inverso do (git add) enquanto o git add manda para prontos a receberem um commit o git rest tira ele de la e lhe coloca no estado normal.
+Att: No nosso dia dia trabalhamos nas branchs secundarias so apois colcluir a branch secundaria e ver que deu certo ]e que a gente merge com a branch maiin a nossa branch princpal, e nunca sair sem fazer o commit.
+12 – git branch –m -> ]e o comando que serve para renomear a branch
+13 – touch -> O comando (touch + nomedoarquivo.txt) ou outra extensao serve para criar um novo arquivo sem nenhuma informacao.
+//COMANDOS PARA VINCULAR O NOSSO GIT LOCAL COM O GITHUB, PASSOS.
+1.	Ter Uma  conta no github configurada,.
+2.	Para vinncular o nosso repositorio local com o do guithub usar o link apartir do (git remote add origin + o link)
+3.	Para enviar todos os nossos dados da nossa branch main usamos o comando (git push origin main) isto enviara o estado atual da nossa branch mais para o github, ]e como se fosse uma sincronizacao. O mesmo fazemos caso queiramos mandar os dados de outra branch. Exe: git push origin secundaria01, isto envia altmaticamente a nossa branch  seccundaria para a nossa origem remota.
+4.	Para vincular as nossas branchs la na nossa origen remota fizemos um PULL REQUEST, mas isto nao nao ]e fazer o merge, ]e apenas uma fazer da aprovacao e a subida da branch secundaria.
+5.	Apois fazer o Pull Request ]e que fizemos o merge, caso a gente concorde com esta branch
+6.	Para atualizar a nossa main local com os dados vindos da main remota, usamos o comando (git pull origin main), este ]e o oposto do (git push origin main).
+//FORK
+O fork, ]e oclone de um codigo completo, que copiado o link apartir do github do perfil de alguem podemos colar o link em uma nossa pasta local e fizemos a alteracao do que precisamos fazer depois enviar um pullrequest para o  dono de maneira a ver se ele aprova ou nao a nossa alteracao. Nesse caso usamos o comando
+(git clone + o link da fork copiada)
+// GITHUB &VS CODE
+1.	Ao trabalhar num projecto, la no nosso github, temos que ter duas branchs, que sao a main e a develop. A branch develop e uma branch que sera uma como se fosse a main recebenddo todos os pull request que aprovemos, caso esteja tudo ok, dai e que vinculamos a nossa develop com a branch main.
+2.	Para sincronizar uma develop, ou outra branch exxistente no nosso github la na origem remota, usamos o comando (git fetch) apois o comando (git fetch) usamos o comando (git checkout + o nome da branch de maneira a entrar na branch importada do github ou da nossa origem remotra.
+3.	Ja dentro da nossa branch secundaria nesse caso a develop. Podemos comecar a trabalhar de maneira que a nossa develop sirva como a main no momento sendo assim. Fizemos o seguinte comando: (git pull origin develop) – usamos este comando para garantir que a nossa branch develop esteja totalmente atualizada. Dai comecamos o trabalho criando novas branchs para a nossa branch develop. Com os comandos git checkout –b +categoriadabrach/nomedabranch. isto tudo apaprtir da develop, so dentro da develop ]e que usamos esta padronizacao.
+Obs: as categorias da branchs tenhem cada uma objecticos diferentes, para isto pesquisar sobre e colocar em pratica. 
+Att: Conforme tem a padronizacao de branchs, tambm tem a padronizacao de commits, Tambm pesquisar e gurdar aqui no nosso pc.
+//GITKEEP E GITIGNOR
+O Git e uma extensao criada para versionar arquivos de texto, entao quando queremos que ao trabalhar em um projecto e la tenha uma foto ou algo do genero deentro da pasta a trabalhar, para nao dar bug, ou problema criamos um arquivo dentro da nossa pasta(repositorio) com o seguinte nome (.gitignore) e em seguida dentro deste arquivo colocamos o nome do arquivo que queremos que o git ignore. Ex: picsart.jp dentro  do arquivo criado (.gitignore).
+Outra forma ]e fazer a marcacao do o (*) onde colocamos (*.jp) nesse cxaso todos os arquivos que tenham esta extensao serao ignorados pelo git.
+O git nao le arquivos ignorados, portanto ao fazer a sincronizacao com o nosso repositorio remoto a pasta com os arquivos ignorados nao ira aparecer la no nosso repositorio remoto. Para que a pasta com os arquivosignorados apareca teremos de criar um ovo arquivo no nosso repositorio local, como seguinte nome (.gitkeep), mas dentro da pasta que queremos que aparece . dentro da pasta onde estao os arquivos ignorados criamos um novo arquivo chamado (.gitkeep). Serve para mostrar ao nosso repositorio remoto que aquela pasta existe.
