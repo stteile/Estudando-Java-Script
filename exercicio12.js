@@ -1,4 +1,4 @@
-// COMPARAFAO DE IGUALDADE DE OBJECTOS
+// COMPARAÇÃO DE IGUALDADE DE OBJECTOS
 
 function endereco(rua, cidade, cep) {
     this.rua = rua,
