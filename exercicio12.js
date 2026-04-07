@@ -30,3 +30,4 @@ console.log(temEnderecoMemoriaiguais(endereco1, endereco2))
 // passar para ela o valor de um dos enderecos existentes, vai e compARAMOS 
 // ela retornara true pois o local da caixinha sera o mesmo.
 
+//Resolvido
